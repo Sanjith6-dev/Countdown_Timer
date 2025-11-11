@@ -1,0 +1,60 @@
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  min-width: 500px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.timer {
+  font-size: 70px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
